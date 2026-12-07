@@ -1,6 +1,6 @@
 # XAVI model audit
 
-Run 2026-12-06 15:51: **86 of 86 checks pass.**
+Run 2026-12-07 19:59: **86 of 86 checks pass.**
 
 ## Data
 
@@ -30,9 +30,9 @@ Run 2026-12-06 15:51: **86 of 86 checks pass.**
 | PASS | Shell segments 2025: tax ties to group accounts | segment total 11,637 vs group 11,637 |
 | PASS | Shell segments 2025: income ties to group accounts | segment total 18,119 vs group 18,119 |
 | PASS | Shell segments: every row sums to its reported total | max rounding difference $0m |
-| PASS | Price history is recent (≤ 7 days old) | last price 2026-12-06, 0 days old |
-| PASS | Market inputs match the latest price date | market inputs 2026-12-04 vs prices 2026-12-04 |
-| PASS | Price gaps are holiday-sized only (< 5% of days) | max gaps 54 of 1543 days |
+| PASS | Price history is recent (≤ 7 days old) | last price 2026-12-07, 0 days old |
+| PASS | Market inputs match the latest price date | market inputs 2026-12-07 vs prices 2026-12-07 |
+| PASS | Price gaps are holiday-sized only (< 5% of days) | max gaps 53 of 1543 days |
 
 ## Forecast
 
@@ -66,8 +66,8 @@ Run 2026-12-06 15:51: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | SHELL: zero-shock path reproduces the DCF | 2,785.9196p vs 2,785.9196p |
-| PASS | BP: zero-shock path reproduces the DCF | 955.2122p vs 955.2122p |
+| PASS | SHELL: zero-shock path reproduces the DCF | 2,777.8958p vs 2,777.8958p |
+| PASS | BP: zero-shock path reproduces the DCF | 953.1732p vs 953.1732p |
 
 ## LBO
 
@@ -98,7 +98,7 @@ Run 2026-12-06 15:51: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | default terms: opening balance sheet balances | -5.8e-11 |
+| PASS | default terms: opening balance sheet balances | 8.7e-11 |
 | PASS | default terms: pro forma forecast balances |  |
 | PASS | default terms: sources = uses |  |
 | PASS | default terms: goodwill = price − fair value of net assets |  |
@@ -131,4 +131,4 @@ Run 2026-12-06 15:51: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | Automated test suite passes | 87 passed in 3.53s |
+| PASS | Automated test suite passes | 87 passed in 2.13s |
