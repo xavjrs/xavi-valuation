@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-07 19:59",
+  "run_at": "2026-12-08 18:53",
   "passed": 86,
   "total": 86,
   "results": [
@@ -151,19 +151,19 @@
       "area": "Data",
       "check": "Price history is recent (\u2264 7 days old)",
       "passed": true,
-      "detail": "last price 2026-12-07, 0 days old"
+      "detail": "last price 2026-12-08, 0 days old"
     },
     {
       "area": "Data",
       "check": "Market inputs match the latest price date",
       "passed": true,
-      "detail": "market inputs 2026-12-07 vs prices 2026-12-07"
+      "detail": "market inputs 2026-12-08 vs prices 2026-12-08"
     },
     {
       "area": "Data",
       "check": "Price gaps are holiday-sized only (< 5% of days)",
       "passed": true,
-      "detail": "max gaps 53 of 1543 days"
+      "detail": "max gaps 53 of 1544 days"
     },
     {
       "area": "Forecast",
@@ -259,7 +259,7 @@
       "area": "Monte Carlo",
       "check": "SHELL: zero-shock path reproduces the DCF",
       "passed": true,
-      "detail": "2,777.8958p vs 2,777.8958p"
+      "detail": "2,783.3243p vs 2,783.3243p"
     },
     {
       "area": "DCF",
@@ -283,7 +283,7 @@
       "area": "Monte Carlo",
       "check": "BP: zero-shock path reproduces the DCF",
       "passed": true,
-      "detail": "953.1732p vs 953.1732p"
+      "detail": "956.1633p vs 956.1633p"
     },
     {
       "area": "LBO",
@@ -409,7 +409,7 @@
       "area": "Merger",
       "check": "default terms: opening balance sheet balances",
       "passed": true,
-      "detail": "8.7e-11"
+      "detail": "-2.9e-11"
     },
     {
       "area": "Merger",
@@ -457,7 +457,7 @@
       "area": "Merger",
       "check": "all cash, 50% premium: opening balance sheet balances",
       "passed": true,
-      "detail": "0.0e+00"
+      "detail": "1.5e-10"
     },
     {
       "area": "Merger",
@@ -517,7 +517,7 @@
       "area": "Tests",
       "check": "Automated test suite passes",
       "passed": true,
-      "detail": "87 passed in 2.13s"
+      "detail": "87 passed in 3.48s"
     }
   ]
 }
