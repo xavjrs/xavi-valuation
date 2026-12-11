@@ -1,6 +1,6 @@
 # XAVI model audit
 
-Run 2026-12-10 23:16: **86 of 86 checks pass.**
+Run 2026-12-11 23:48: **86 of 86 checks pass.**
 
 ## Data
 
@@ -30,9 +30,9 @@ Run 2026-12-10 23:16: **86 of 86 checks pass.**
 | PASS | Shell segments 2025: tax ties to group accounts | segment total 11,637 vs group 11,637 |
 | PASS | Shell segments 2025: income ties to group accounts | segment total 18,119 vs group 18,119 |
 | PASS | Shell segments: every row sums to its reported total | max rounding difference $0m |
-| PASS | Price history is recent (≤ 7 days old) | last price 2026-12-10, 0 days old |
-| PASS | Market inputs match the latest price date | market inputs 2026-12-10 vs prices 2026-12-10 |
-| PASS | Price gaps are holiday-sized only (< 5% of days) | max gaps 53 of 1546 days |
+| PASS | Price history is recent (≤ 7 days old) | last price 2026-12-11, 0 days old |
+| PASS | Market inputs match the latest price date | market inputs 2026-12-11 vs prices 2026-12-11 |
+| PASS | Price gaps are holiday-sized only (< 5% of days) | max gaps 53 of 1547 days |
 
 ## Forecast
 
@@ -66,8 +66,8 @@ Run 2026-12-10 23:16: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | SHELL: zero-shock path reproduces the DCF | 2,830.8148p vs 2,830.8148p |
-| PASS | BP: zero-shock path reproduces the DCF | 969.6634p vs 969.6634p |
+| PASS | SHELL: zero-shock path reproduces the DCF | 2,864.0576p vs 2,864.0576p |
+| PASS | BP: zero-shock path reproduces the DCF | 984.0368p vs 984.0368p |
 
 ## LBO
 
@@ -106,7 +106,7 @@ Run 2026-12-10 23:16: **86 of 86 checks pass.**
 | PASS | all stock, 10% divested: pro forma forecast balances |  |
 | PASS | all stock, 10% divested: sources = uses |  |
 | PASS | all stock, 10% divested: goodwill = price − fair value of net assets |  |
-| PASS | all cash, 50% premium: opening balance sheet balances | -5.8e-11 |
+| PASS | all cash, 50% premium: opening balance sheet balances | -8.7e-11 |
 | PASS | all cash, 50% premium: pro forma forecast balances |  |
 | PASS | all cash, 50% premium: sources = uses |  |
 | PASS | all cash, 50% premium: goodwill = price − fair value of net assets |  |
@@ -131,4 +131,4 @@ Run 2026-12-10 23:16: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | Automated test suite passes | 87 passed in 3.42s |
+| PASS | Automated test suite passes | 87 passed in 2.08s |
