@@ -18,11 +18,11 @@
     "beta_obs_weeks": 309
   },
   "_common": {
-    "gbpusd": 1.291789412498474,
-    "risk_free_spot": 0.048829998970031735,
-    "risk_free_1y_avg": 0.0456087697309161,
-    "risk_free_blend": 0.04721938435047392,
-    "short_rate": 0.04244999885559082,
+    "gbpusd": 1.2842081785202026,
+    "risk_free_spot": 0.04859000205993652,
+    "risk_free_1y_avg": 0.04563726181075687,
+    "risk_free_blend": 0.04711363193534669,
+    "short_rate": 0.042630000114440916,
     "equity_risk_premium": 0.05
   }
 }
