@@ -1,6 +1,6 @@
 # XAVI model audit
 
-Run 2026-12-16 02:30: **86 of 86 checks pass.**
+Run 2026-12-16 17:27: **86 of 86 checks pass.**
 
 ## Data
 
@@ -31,8 +31,8 @@ Run 2026-12-16 02:30: **86 of 86 checks pass.**
 | PASS | Shell segments 2025: income ties to group accounts | segment total 18,119 vs group 18,119 |
 | PASS | Shell segments: every row sums to its reported total | max rounding difference $0m |
 | PASS | Price history is recent (≤ 7 days old) | last price 2026-12-16, 0 days old |
-| PASS | Market inputs match the latest price date | market inputs 2026-12-14 vs prices 2026-12-14 |
-| PASS | Price gaps are holiday-sized only (< 5% of days) | max gaps 55 of 1550 days |
+| PASS | Market inputs match the latest price date | market inputs 2026-12-16 vs prices 2026-12-16 |
+| PASS | Price gaps are holiday-sized only (< 5% of days) | max gaps 53 of 1550 days |
 
 ## Forecast
 
@@ -66,8 +66,8 @@ Run 2026-12-16 02:30: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | SHELL: zero-shock path reproduces the DCF | 2,903.6954p vs 2,903.6954p |
-| PASS | BP: zero-shock path reproduces the DCF | 995.4721p vs 995.4721p |
+| PASS | SHELL: zero-shock path reproduces the DCF | 2,932.8059p vs 2,932.8059p |
+| PASS | BP: zero-shock path reproduces the DCF | 1,008.9339p vs 1,008.9339p |
 
 ## LBO
 
@@ -98,7 +98,7 @@ Run 2026-12-16 02:30: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | default terms: opening balance sheet balances | 5.8e-11 |
+| PASS | default terms: opening balance sheet balances | 1.2e-10 |
 | PASS | default terms: pro forma forecast balances |  |
 | PASS | default terms: sources = uses |  |
 | PASS | default terms: goodwill = price − fair value of net assets |  |
@@ -106,7 +106,7 @@ Run 2026-12-16 02:30: **86 of 86 checks pass.**
 | PASS | all stock, 10% divested: pro forma forecast balances |  |
 | PASS | all stock, 10% divested: sources = uses |  |
 | PASS | all stock, 10% divested: goodwill = price − fair value of net assets |  |
-| PASS | all cash, 50% premium: opening balance sheet balances | -5.8e-11 |
+| PASS | all cash, 50% premium: opening balance sheet balances | -8.7e-11 |
 | PASS | all cash, 50% premium: pro forma forecast balances |  |
 | PASS | all cash, 50% premium: sources = uses |  |
 | PASS | all cash, 50% premium: goodwill = price − fair value of net assets |  |
@@ -131,4 +131,4 @@ Run 2026-12-16 02:30: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | Automated test suite passes | 87 passed in 2.48s |
+| PASS | Automated test suite passes | 87 passed in 2.17s |
