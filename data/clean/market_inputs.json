@@ -1,28 +1,28 @@
 {
   "shell": {
     "ticker": "SHEL.L",
-    "price_gbp_pence": 3665.0,
-    "price_date": "2026-12-18",
+    "price_gbp_pence": 3711.5,
+    "price_date": "2026-12-21",
     "shares_m": 5602.185325,
     "beta_raw": 0.946,
     "beta_blume": 0.964,
-    "beta_obs_weeks": 310
+    "beta_obs_weeks": 311
   },
   "bp": {
     "ticker": "BP.L",
-    "price_gbp_pence": 545.9000244140625,
-    "price_date": "2026-12-18",
+    "price_gbp_pence": 555.0999755859375,
+    "price_date": "2026-12-21",
     "shares_m": 15454.275602,
     "beta_raw": 0.913,
     "beta_blume": 0.942,
-    "beta_obs_weeks": 310
+    "beta_obs_weeks": 311
   },
   "_common": {
-    "gbpusd": 1.277204513549805,
-    "risk_free_spot": 0.04979000091552734,
-    "risk_free_1y_avg": 0.045756626904956875,
-    "risk_free_blend": 0.04777331391024211,
-    "short_rate": 0.04289999961853028,
+    "gbpusd": 1.277432918548584,
+    "risk_free_spot": 0.050220003128051756,
+    "risk_free_1y_avg": 0.04579257929135883,
+    "risk_free_blend": 0.048006291209705294,
+    "short_rate": 0.04307000160217285,
     "equity_risk_premium": 0.05
   }
 }
