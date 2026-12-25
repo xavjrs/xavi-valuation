@@ -14,11 +14,11 @@
     "price_date": "2026-12-24",
     "shares_m": 15454.275602,
     "beta_raw": 0.914,
-    "beta_blume": 0.942,
+    "beta_blume": 0.943,
     "beta_obs_weeks": 311
   },
   "_common": {
-    "gbpusd": 1.2784290313720703,
+    "gbpusd": 1.2791650295257568,
     "risk_free_spot": 0.050279998779296876,
     "risk_free_1y_avg": 0.0458944046686566,
     "risk_free_blend": 0.048087201723976736,
