@@ -1,6 +1,6 @@
 # XAVI model audit
 
-Run 2026-12-30 14:36: **86 of 86 checks pass.**
+Run 2026-12-31 14:47: **86 of 86 checks pass.**
 
 ## Data
 
@@ -30,9 +30,9 @@ Run 2026-12-30 14:36: **86 of 86 checks pass.**
 | PASS | Shell segments 2025: tax ties to group accounts | segment total 11,637 vs group 11,637 |
 | PASS | Shell segments 2025: income ties to group accounts | segment total 18,119 vs group 18,119 |
 | PASS | Shell segments: every row sums to its reported total | max rounding difference $0m |
-| PASS | Price history is recent (≤ 7 days old) | last price 2026-12-30, 0 days old |
-| PASS | Market inputs match the latest price date | market inputs 2026-12-30 vs prices 2026-12-30 |
-| PASS | Price gaps are holiday-sized only (< 5% of days) | max gaps 53 of 1559 days |
+| PASS | Price history is recent (≤ 7 days old) | last price 2026-12-31, 0 days old |
+| PASS | Market inputs match the latest price date | market inputs 2026-12-31 vs prices 2026-12-31 |
+| PASS | Price gaps are holiday-sized only (< 5% of days) | max gaps 53 of 1560 days |
 
 ## Forecast
 
@@ -66,8 +66,8 @@ Run 2026-12-30 14:36: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | SHELL: zero-shock path reproduces the DCF | 2,826.3149p vs 2,826.3149p |
-| PASS | BP: zero-shock path reproduces the DCF | 968.5232p vs 968.5232p |
+| PASS | SHELL: zero-shock path reproduces the DCF | 2,803.2206p vs 2,803.2206p |
+| PASS | BP: zero-shock path reproduces the DCF | 959.1684p vs 959.1684p |
 
 ## LBO
 
@@ -98,15 +98,15 @@ Run 2026-12-30 14:36: **86 of 86 checks pass.**
 
 | Status | Check | Detail |
 |---|---|---|
-| PASS | default terms: opening balance sheet balances | -2.9e-11 |
+| PASS | default terms: opening balance sheet balances | -8.7e-11 |
 | PASS | default terms: pro forma forecast balances |  |
 | PASS | default terms: sources = uses |  |
 | PASS | default terms: goodwill = price − fair value of net assets |  |
-| PASS | all stock, 10% divested: opening balance sheet balances | 5.8e-11 |
+| PASS | all stock, 10% divested: opening balance sheet balances | 0.0e+00 |
 | PASS | all stock, 10% divested: pro forma forecast balances |  |
 | PASS | all stock, 10% divested: sources = uses |  |
 | PASS | all stock, 10% divested: goodwill = price − fair value of net assets |  |
-| PASS | all cash, 50% premium: opening balance sheet balances | 2.9e-11 |
+| PASS | all cash, 50% premium: opening balance sheet balances | 0.0e+00 |
 | PASS | all cash, 50% premium: pro forma forecast balances |  |
 | PASS | all cash, 50% premium: sources = uses |  |
 | PASS | all cash, 50% premium: goodwill = price − fair value of net assets |  |
