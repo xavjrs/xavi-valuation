@@ -3,7 +3,7 @@
     "ticker": "SHEL.L",
     "price_gbp_pence": 3924.0,
     "price_date": "2026-12-31",
-    "shares_m": 5590.797708,
+    "shares_m": 5588.716708,
     "beta_raw": 0.951,
     "beta_blume": 0.967,
     "beta_obs_weeks": 312
@@ -14,15 +14,15 @@
     "price_date": "2026-12-31",
     "shares_m": 15454.275602,
     "beta_raw": 0.914,
-    "beta_blume": 0.942,
+    "beta_blume": 0.943,
     "beta_obs_weeks": 312
   },
   "_common": {
-    "gbpusd": 1.269776701927185,
-    "risk_free_spot": 0.05175000190734863,
-    "risk_free_1y_avg": 0.046045714181567,
-    "risk_free_blend": 0.048897858044457815,
-    "short_rate": 0.04297999858856201,
+    "gbpusd": 1.266688585281372,
+    "risk_free_spot": 0.051999998092651364,
+    "risk_free_1y_avg": 0.04604670622992137,
+    "risk_free_blend": 0.049023352161286365,
+    "short_rate": 0.04307000160217285,
     "equity_risk_premium": 0.05
   }
 }
